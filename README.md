@@ -23,4 +23,4 @@ Welcome to my corner of GitHub. I'm **LexiMetal89**—I use this space to experi
 - Music & Creative Tech
 
 #### 📌 Around my profile
-Feel free to poke around my repositories as I add more projects. Always down to learn something new, break things to see how they work, and build cool stuff along the way.
+Feel free to poke around my repositories as I add more projects. Always down to learn something new, break things to see how they work, and build cool stuff along the way!
